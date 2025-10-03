@@ -1,10 +1,21 @@
-// Haz una funcion que convierta un número decimal a binario
-// Haga un proceso manual, no use funciones nativas de JS
-/**
- *
- * @param {number} n Número decimal
- * @returns {string} Número binario
- */
+
 function binario(n) {
-  return ''; // <-- Retorna la respuesta correcta
+  let resultado = "";
+
+  if (n === 0) {
+    return "0";
+  }
+
+  while (n > 0) {
+    let resto = n % 2;         
+    resultado = resto + resultado; 
+    n = Math.floor(n / 2);     
+  }
+  return resultado;
 }
+
+console.log(binario(10)); 
+console.log(binario(6));  
+console.log(binario(0));  
+
+export default binario;

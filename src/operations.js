@@ -1,22 +1,18 @@
-// Haz una función que reciba dos números y retorne un objeto con las operaciones básicas (suma, resta, multiplicación y división)
-/**
- *
- * @param {number} a
- * @param {number} b
- * @returns {number} resultado de la operación
- */
 export const suma = (a, b) => {
-  return 0;
+  return a + b;
 };
 
 export const resta = (a, b) => {
-  return 0;
+  return a - b;
 };
 
 export const mult = (a, b) => {
-  return 0;
+  return a * b;
 };
 
 export const div = (a, b) => {
-  return 0;
+  if (b === 0) {
+    return undefined;
+  }
+  return a / b;
 };

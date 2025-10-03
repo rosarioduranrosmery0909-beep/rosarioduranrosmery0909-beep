@@ -5,7 +5,23 @@
  * @returns {number} Factorial de n
  */
 function factorial(n) {
-  return n; // <-- Retorna la respuesta correcta
+  // Si n es negativo, retornar undefined
+  if (n < 0) {
+    return undefined;
+  }
+  
+  // El factorial de 0 es 1 por definición
+  if (n === 0) {
+    return 1;
+  }
+  
+  // Calcular factorial para números positivos
+  let result = 1;
+  for (let i = 1; i <= n; i++) {
+    result *= i;
+  }
+  
+  return result;
 }
 
 export default factorial;
